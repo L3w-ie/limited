@@ -8,8 +8,9 @@ const Navbar = () => {
         <div className="navbar navbar-expand-lg">
           <Link className='navbar-brand text-white'>Easy ltd</Link>
 
-          <button className='nav-toggler' type='button' data-bs-toggle="collapse" data-bs-target='#navbarnav '>
-            <span className='"navbar-toggler-icon'></span>
+          <button className='navbar-toggler' type='button' data-bs-toggle="collapse" data-bs-target='#navbarnav '>
+            <span className='
+            navbar-toggler-icon'></span>
           </button>
 
           <div className="container-fluid">
